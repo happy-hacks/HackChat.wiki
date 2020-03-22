@@ -27,5 +27,5 @@
 // circle ci
 
 #### node dependencies:
->socket.io
+>socket.io <br>
 SASS
