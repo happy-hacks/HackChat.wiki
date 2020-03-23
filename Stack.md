@@ -1,23 +1,18 @@
 ## Mern Stack
 **MongoDB, Express, React and Node.js.**
 
-#### Server: 
->Express.js
-
-#### Database: 
-> mongoDB
-
 #### Host: 
 >Netlify
 
 #### Version control:
 > Github
+ 
+#### Branching strategy:
+> Release flow
+[Release flow example](https://blog.zuru.tech/git/2019/01/25/release-flow-a-git-workflow)
 
 #### Task control:
 >Github KanBan
- 
-#### Branching strategy:
-> feature branching
 
 #### Style:
 >SASS
