@@ -8,7 +8,7 @@
 > Github
  
 #### Branching strategy:
-> Release flow
+> Release flow <br>
 [Release flow example](https://blog.zuru.tech/git/2019/01/25/release-flow-a-git-workflow)
 
 #### Task control:
